@@ -46,7 +46,11 @@ export function AddMovieModal({
             </Modal.Header>
             <Modal.Body>
                 {/* Title */}
-                <Form.Group controlId="formMovieId" as={Row}>
+                <Form.Group
+                    controlId="formMovieId"
+                    as={Row}
+                    label="YouTube ID:"
+                >
                     <Form.Label column sm={3}>
                         YouTube ID:
                     </Form.Label>
